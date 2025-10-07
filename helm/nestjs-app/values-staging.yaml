@@ -1,0 +1,29 @@
+# Staging environment overrides
+replicaCount: 2
+
+config:
+  nodeEnv: staging
+  enableSwagger: true
+  logLevel: info
+  corsOrigin: "https://staging.yourdomain.com"
+
+resources:
+  limits:
+    cpu: 500m
+    memory: 512Mi
+  requests:
+    cpu: 250m
+    memory: 256Mi
+
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 5
+
+ingress:
+  enabled: true
+  hosts:
+    - host: api-staging.yourdomain.com
+      paths:
+        - path: /
+          pathType: Prefix

@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: nestjs-app
+data:
+  NODE_ENV: "staging"
+  ENABLE_SWAGGER: "true"
+  LOG_LEVEL: "info"
+  CORS_ORIGIN: "https://staging.yourdomain.com"
+  # Different database schema for staging
+  DB_NAME: "nestjs_staging"
+  # Or use same DB with schema prefix
+  # DB_SCHEMA: "staging"

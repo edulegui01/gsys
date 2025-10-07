@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: nestjs-app
+data:
+  NODE_ENV: "production"
+  ENABLE_SWAGGER: "false"
+  LOG_LEVEL: "warn"
+  CORS_ORIGIN: "https://yourdomain.com"
+  # Production database
+  DB_NAME: "nestjs_production"
+  # Or use same DB with schema prefix
+  # DB_SCHEMA: "production"

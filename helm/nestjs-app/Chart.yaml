@@ -1,0 +1,17 @@
+apiVersion: v2
+name: nestjs-app
+description: Enterprise-ready NestJS application with TypeORM, Redis, MinIO, and JWT Auth
+type: application
+version: 2.0.0
+appVersion: "2.0.0"
+keywords:
+  - nestjs
+  - typescript
+  - enterprise
+  - microservice
+  - api
+maintainers:
+  - name: Jesus Baez
+    email: jesusbclock@gmail.com
+sources:
+  - https://github.com/iamLayzo/nestjs-service-template

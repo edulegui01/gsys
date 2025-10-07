@@ -1,0 +1,22 @@
+# Development environment overrides
+replicaCount: 1
+
+config:
+  nodeEnv: development
+  enableSwagger: true
+  logLevel: debug
+  corsOrigin: "*"
+
+resources:
+  limits:
+    cpu: 250m
+    memory: 256Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+
+autoscaling:
+  enabled: false
+
+ingress:
+  enabled: false
