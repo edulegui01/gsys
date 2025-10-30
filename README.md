@@ -186,7 +186,7 @@ npm install -g pnpm@9.14.2
 The project is fully dockerized 🐳, if we want to start the app in **development mode**, we just need to run:
 
 ```bash
-docker-compose up -d my-service-dev
+docker-compose up -d gsys-dev
 ```
 
 This development mode will work with **hot-reload** and expose a **debug port**, port `9229`, so later we can connect to it from our editor.
@@ -212,7 +212,7 @@ Now, you should be able to start debugging configuring using your IDE. For examp
 Also, if you want to run the **production mode**, you can run:
 
 ```bash
-docker-compose up -d my-service-production
+docker-compose up -d gsys-production
 ```
 
 The service provides several important endpoints:

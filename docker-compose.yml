@@ -2,12 +2,12 @@ services:
   # PostgreSQL Database
   postgres:
     image: postgres:16-alpine
-    container_name: nestjs-postgres
+    container_name: gsys-postgres
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${DB_USERNAME:-postgres}
       POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
-      POSTGRES_DB: ${DB_DATABASE:-nestjs_template}
+      POSTGRES_DB: ${DB_DATABASE:-gsys}
     ports:
       - "${DB_PORT:-5432}:5432"
     volumes:
@@ -21,7 +21,7 @@ services:
   # Redis Cache & Queue
   redis:
     image: redis:7-alpine
-    container_name: nestjs-redis
+    container_name: gsys-redis
     restart: unless-stopped
     ports:
       - "${REDIS_PORT:-6379}:6379"
@@ -36,7 +36,7 @@ services:
   # MinIO S3-compatible storage
   minio:
     image: minio/minio:latest
-    container_name: nestjs-minio
+    container_name: gsys-minio
     restart: unless-stopped
     command: server /data --console-address ":9001"
     environment:
@@ -56,7 +56,7 @@ services:
   # Mailhog (Email testing)
   mailhog:
     image: mailhog/mailhog:latest
-    container_name: nestjs-mailhog
+    container_name: gsys-mailhog
     restart: unless-stopped
     ports:
       - "1025:1025"  # SMTP
@@ -65,8 +65,8 @@ services:
       driver: none
 
   # Application - Production
-  my-service-production:
-    container_name: my-service-production
+  gsys-production:
+    container_name: gsys-production
     build:
       target: production
       context: .
@@ -97,8 +97,8 @@ services:
           memory: "256m"
 
   # Application - Development
-  my-service-dev:
-    container_name: my-service-dev
+  gsys-dev:
+    container_name: gsys-dev
     restart: unless-stopped
     env_file: .env
     build:
@@ -142,7 +142,7 @@ services:
     ports:
       - "5665:5665"
     environment:
-      BASE_URL: "http://my-service-dev:3000"
+      BASE_URL: "http://gsys-dev:3000"
       K6_WEB_DASHBOARD_EXPORT: "report.html"
       K6_WEB_DASHBOARD_PERIOD: "1s"
       K6_WEB_DASHBOARD_OPEN: "true"
@@ -152,7 +152,7 @@ services:
       "/tests/performance/contexts/users/get-users.mjs"
     ]
     depends_on:
-      - my-service-dev
+      - gsys-dev
 
 volumes:
   postgres_data:

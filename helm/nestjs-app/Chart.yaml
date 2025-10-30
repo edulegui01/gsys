@@ -1,5 +1,5 @@
 apiVersion: v2
-name: nestjs-app
+name: gsys
 description: Enterprise-ready NestJS application with TypeORM, Redis, MinIO, and JWT Auth
 type: application
 version: 2.0.0

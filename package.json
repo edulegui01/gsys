@@ -1,5 +1,5 @@
 {
-  "name": "nestjs-service-template",
+  "name": "gsys",
   "version": "2.0.0",
   "description": "Enterprise-ready NestJS service template with TypeORM, Redis, MinIO, JWT Auth, and more",
   "author": "Jesus Baez <jesusbclock@gmail.com>",

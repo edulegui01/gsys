@@ -32,7 +32,7 @@ Esta plantilla incluye todo lo que necesitas para construir aplicaciones de prod
 
    ```bash
    git clone <tu-repo-url>
-   cd nestjs-service-template
+   cd gsys
    ```
 
 2. **Instalar pnpm globalmente**
@@ -183,11 +183,11 @@ async delete(@Param('id') id: string) { }
 
 ```bash
 # Desarrollo
-docker-compose up -d my-service-dev
-docker-compose logs -f my-service-dev
+docker-compose up -d gsys-dev
+docker-compose logs -f gsys-dev
 
 # Producción
-docker-compose up -d my-service-production
+docker-compose up -d gsys-production
 
 # Build
 node --run build

@@ -17,8 +17,8 @@ Thank you for your interest in contributing to this NestJS Service Template!
 2. Clone your fork:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/nestjs-service-template.git
-   cd nestjs-service-template
+   git clone https://github.com/YOUR_USERNAME/gsys.git
+   cd gsys
    ```
 
 3. Install dependencies:
@@ -253,7 +253,7 @@ pnpm seed
 1. Start dev environment:
 
    ```bash
-   docker-compose up -d my-service-dev
+   docker-compose up -d gsys-dev
    ```
 
 2. Attach debugger to port 9229

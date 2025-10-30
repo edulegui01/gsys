@@ -419,7 +419,7 @@ jobs:
       - uses: actions/checkout@v3
 
       - name: Start services
-        run: docker-compose up -d my-service-production postgres redis minio
+        run: docker-compose up -d gsys-production postgres redis minio
 
       - name: Wait for services
         run: sleep 30

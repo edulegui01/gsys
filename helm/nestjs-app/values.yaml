@@ -1,10 +1,10 @@
-# Default values for nestjs-app
+# Default values for gsys
 # This is a YAML-formatted file.
 
 replicaCount: 3
 
 image:
-  repository: your-registry/nestjs-app
+  repository: your-registry/gsys
   pullPolicy: IfNotPresent
   tag: "latest"
 
